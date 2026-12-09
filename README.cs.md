@@ -1,11 +1,10 @@
 # ConsolePi+ 2.0.0 – správa a instalace na Raspberry Pi 3
 
 Zdrojový kód je ve verzi **2.0.0** s novým [Ping Monitorem](docs/PING-MONITOR.md).
-[Předběžné vydání 2.0.0](https://github.com/jiriflos-eng/ConsolePi-Plus/releases/tag/v2.0.0-r2)
-obsahuje sanitizovaný image, Imager manifest, instalační a zdrojový archiv a
-SHA-256. Nový image ještě vyžaduje první start a reboot z čerstvě zapsané SD;
-stabilní `latest` zatím zůstává 1.9.1. Podepsaný aktualizační balíček 2.0.0 není
-součástí vydání. Historické snímky níže zachycují rozhraní 1.9.1.
+[Aktuální stabilní vydání](https://github.com/jiriflos-eng/ConsolePi-Plus/releases/tag/v2.0.0-r3) obsahuje aplikaci
+ConsolePi+ 2.0.0 a generický image r3 pro Raspberry Pi 3, Imager manifest,
+instalační a zdrojový archiv a kontrolní součty SHA-256.
+Podepsaný aktualizační balíček 2.0.0 není součástí vydání. Historické snímky níže zachycují rozhraní 1.9.1.
 
 ![ConsolePi+ 1.9.1 – administrační přehled](docs/screenshots/1.9.1/01-prehled.jpg)
 
@@ -13,9 +12,9 @@ Aktuální [obrazový přehled rozhraní](docs/WEB-UI.md) a
 [bezpečnostní podklady pro audit](docs/security/README.md) obsahují snímky
 z testovacího RPi z 6. 10. 2026. Zobrazené adresy jsou příklady.
 
-## Image 2.0.0 k ověření v Raspberry Pi Imageru
+## Instalace stabilního image 2.0.0 r3 v Raspberry Pi Imageru
 
-Stáhněte a otevřete [manifest verze 2.0.0](https://github.com/jiriflos-eng/ConsolePi-Plus/releases/download/v2.0.0-r2/ConsolePi-Plus-2.0.0-r2.rpi-imager-manifest),
+Stáhněte a otevřete [pevný manifest verze 2.0.0 r3](https://github.com/jiriflos-eng/ConsolePi-Plus/releases/download/v2.0.0-r3/ConsolePi-Plus-2.0.0-r3.rpi-imager-manifest),
 nebo jeho URL vložte do **Nastavení → Content Repository → Edit** a potvrďte
 **Apply & Restart**. URL sledující nejnovější vydání:
 
@@ -25,11 +24,12 @@ Vyberte Raspberry Pi 3 a ConsolePi+ 2.0.0. Nastavte pouze SSH s jedním veřejn�
 klíčem Ed25519; ostatní přizpůsobení vypněte. Přímé „Use custom“ pro generic
 image nezpřístupňuje požadovanou OS customizaci. Pro statickou IPv4 po ověření
 zápisu upravte `consolepi-network.txt` na boot oddílu před prvním startem.
-Úplný postup: [instalace image](docs/INSTALACE-IMAGE-RPI-IMAGER.txt).
+Informace k prvnímu spuštění a síti najdete v [poznámkách k vydání r3](https://github.com/jiriflos-eng/ConsolePi-Plus/releases/tag/v2.0.0-r3).
 
 ## Ruční instalace na čistý Raspberry Pi OS Lite
 
-Tento postup používá hotový archiv `ConsolePi-Plus-2.0.0-install.tar.gz`. Nevyžaduje bitovou kopii SD karty a je určen pro čistý Raspberry Pi OS Lite s DHCP.
+Stáhněte [instalační archiv 2.0.0](https://github.com/jiriflos-eng/ConsolePi-Plus/releases/download/v2.0.0-r3/ConsolePi-Plus-2.0.0-install.tar.gz) a jeho
+[kontrolní součet SHA-256](https://github.com/jiriflos-eng/ConsolePi-Plus/releases/download/v2.0.0-r3/ConsolePi-Plus-2.0.0-install.tar.gz.sha256). Postup nevyžaduje bitovou kopii SD karty a je určen pro čistý Raspberry Pi OS Lite s DHCP.
 
 ## 1. Vytvoření SSH klíče
 

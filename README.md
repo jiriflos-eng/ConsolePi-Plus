@@ -2,10 +2,9 @@
 
 Source documentation for **ConsolePi+ 2.0.0**, including the new [Ping Monitor](docs/PING-MONITOR.md).
 
-The [2.0.0 prerelease](https://github.com/jiriflos-eng/ConsolePi-Plus/releases/tag/v2.0.0-r2)
-contains a sanitized generic image, Raspberry Pi Imager manifest, installer,
-source archive and SHA-256 checksums. The image awaits a fresh physical SD-card
-first-boot/reboot test; the stable `latest` release remains 1.9.1.
+The [current stable release](https://github.com/jiriflos-eng/ConsolePi-Plus/releases/tag/v2.0.0-r3) contains ConsolePi+ 2.0.0
+and the generic Raspberry Pi 3 image revision r3, the Raspberry Pi Imager
+manifest, installer, source archive and SHA-256 checksums.
 No signed 2.0.0 application update is provided. The screenshots below show 1.9.1.
 
 ![ConsolePi+ 1.9.1 administration overview](docs/screenshots/1.9.1/01-prehled.jpg)
@@ -41,23 +40,23 @@ available in English here and in Czech in [README.cs.md](README.cs.md).
 
 ## Ready-to-flash image with Raspberry Pi Imager
 
-[ConsolePi+ 2.0.0 prerelease](https://github.com/jiriflos-eng/ConsolePi-Plus/releases/tag/v2.0.0-r2)
-includes the generic image and [Imager manifest](https://github.com/jiriflos-eng/ConsolePi-Plus/releases/download/v2.0.0-r2/ConsolePi-Plus-2.0.0-r2.rpi-imager-manifest).
+[ConsolePi+ 2.0.0 stable image r3](https://github.com/jiriflos-eng/ConsolePi-Plus/releases/tag/v2.0.0-r3)
+includes the generic image and [Imager manifest](https://github.com/jiriflos-eng/ConsolePi-Plus/releases/download/v2.0.0-r3/ConsolePi-Plus-2.0.0-r3.rpi-imager-manifest).
 Open the downloaded manifest, or set its URL under Imager Settings → Content Repository → Edit.
 For a repository URL that follows the latest release, use:
 
     https://github.com/jiriflos-eng/ConsolePi-Plus/releases/latest/download/ConsolePi-Plus.rpi-imager-manifest
 
-The version-specific manifest above stays pinned to 2.0.0.
+The version-specific manifest above stays pinned to 2.0.0 image r3.
 Select Raspberry Pi 3, ConsolePi+ 2.0.0 and the SD card, then enable key-only SSH with one Ed25519 public key.
 For static Ethernet IPv4, edit `consolepi-network.txt` on the boot partition after flashing and before the first boot.
-See [the installation guide](docs/INSTALACE-IMAGE-RPI-IMAGER.txt) for SSH-only customization and recovery.
+See the [r3 release notes](https://github.com/jiriflos-eng/ConsolePi-Plus/releases/tag/v2.0.0-r3) for the first-boot and network setup notes.
 
 ## Quick installation on Raspberry Pi OS Lite
 
 Download the matching installer first from
-[ConsolePi-Plus-2.0.0-install.tar.gz](https://github.com/jiriflos-eng/ConsolePi-Plus/releases/download/v2.0.0-r2/ConsolePi-Plus-2.0.0-install.tar.gz).
-Its [SHA-256 checksum](https://github.com/jiriflos-eng/ConsolePi-Plus/releases/download/v2.0.0-r2/ConsolePi-Plus-2.0.0-install.tar.gz.sha256) is
+[ConsolePi-Plus-2.0.0-install.tar.gz](https://github.com/jiriflos-eng/ConsolePi-Plus/releases/download/v2.0.0-r3/ConsolePi-Plus-2.0.0-install.tar.gz).
+Its [SHA-256 checksum](https://github.com/jiriflos-eng/ConsolePi-Plus/releases/download/v2.0.0-r3/ConsolePi-Plus-2.0.0-install.tar.gz.sha256) is
 published alongside it.
 
 1. Use Raspberry Pi Imager to write **Raspberry Pi OS Lite (64-bit)** to the
@@ -249,4 +248,4 @@ From a reviewed source checkout, run:
 With VERSION set to 2.0.0, this creates
 `dist/ConsolePi-Plus-2.0.0-install.tar.gz` and its SHA-256 file locally.
 This command does not publish a GitHub release, build a ready-to-flash image,
-or create a signed application update. Download the corresponding assets from the version-specific 2.0.0 prerelease.
+or create a signed application update. Download the corresponding assets from the [2.0.0 r3 release](https://github.com/jiriflos-eng/ConsolePi-Plus/releases/tag/v2.0.0-r3).
